@@ -318,6 +318,38 @@
       ]
     },
     {
+      "id": "group-mx8s0p6e",
+      "name": "微電腦中古機 95/90口徑",
+      "category": "二手封口機",
+      "sealerType": "微電腦",
+      "price": "NT$11000",
+      "description": "益芳微電腦中古機烤漆款，95&90口徑。機況良好，整台已大整理過，功能正常。實際口徑依現場剩餘機種為主。",
+      "notes": [],
+      "images": [
+        "images/group-mx8s0p6e-mx8s2owx-0.jpg",
+        "images/group-mx8s0p6e-mx8s2pp7-1.jpg",
+        "images/group-mx8s0p6e-mx8s2qhj-2.jpg",
+        "images/group-mx8s0p6e-mx8s2r9s-3.jpg",
+        "images/group-mx8s0p6e-mx8s2rbp-4.jpg"
+      ]
+    },
+    {
+      "id": "group-mx8s3emw",
+      "name": "機械式烤漆LED中古機 95/90口徑",
+      "category": "二手封口機",
+      "sealerType": "機械式",
+      "price": "NT$15000",
+      "description": "益芳機械式烤漆LED款，95&90口徑。9成新機況良好，整台已大整理過，功能正常。實際口徑依現場剩餘機種為主。",
+      "notes": [],
+      "images": [
+        "images/group-mx8s3emw-mx8s4say-0.jpg",
+        "images/group-mx8s3emw-mx8s4sw1-1.jpg",
+        "images/group-mx8s3emw-mx8s4swh-2.jpg",
+        "images/group-mx8s3emw-mx8s4swx-3.jpg",
+        "images/group-mx8s3emw-mx8s4sxe-4.jpg"
+      ]
+    },
+    {
       "id": "group-mwlxecb4",
       "name": "非益芳二手封口機",
       "category": "二手封口機",
