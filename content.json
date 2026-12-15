@@ -426,6 +426,38 @@
         "images/et-58l-178-2.jpg",
         "images/et-58l-178-3.jpg"
       ]
+    },
+    {
+      "id": "group-mxohiqcq",
+      "name": "微電腦封口機 95/90口徑",
+      "category": "二手封口機",
+      "sealerType": "微電腦",
+      "price": "NT$9000",
+      "description": "益芳微電腦中古機烤漆款，95&90口徑。機況良好，整台已大整理過，功能正常。實際口徑依現場剩餘機種為主。",
+      "notes": [],
+      "images": [
+        "images/group-mxohiqcq-mxohjlkj-0.jpg",
+        "images/group-mxohiqcq-mxohjlku-1.jpg",
+        "images/group-mxohiqcq-mxohjll4-2.jpg",
+        "images/group-mxohiqcq-mxohjlln-3.jpg",
+        "images/group-mxohiqcq-mxohjllx-4.jpg"
+      ]
+    },
+    {
+      "id": "group-mxohjpmy",
+      "name": "微電腦封口機 95/90口徑",
+      "category": "二手封口機",
+      "sealerType": "微電腦",
+      "price": "NT$9000",
+      "description": "益芳微電腦中古白鐵款，95&90口徑。機況良好，整台已大整理過，功能正常。實際口徑依現場剩餘機種為主。",
+      "notes": [],
+      "images": [
+        "images/group-mxohjpmy-mxohkjno-0.jpg",
+        "images/group-mxohjpmy-mxohkjny-1.jpg",
+        "images/group-mxohjpmy-mxohkjo6-2.jpg",
+        "images/group-mxohjpmy-mxohkjog-3.jpg",
+        "images/group-mxohjpmy-mxohkjoy-4.jpg"
+      ]
     }
   ],
   "newMachines": [
